@@ -1,0 +1,27 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"xenforoauth": "XenForo نال لاگ ان کرو",
+	"xenforoauth-create": "XenForo نال بݨاؤ",
+	"xenforoauth-desc": "صارفاں کوں XenForo اکاؤنٹ نال لاگ ان کرݨ دی اجازت ݙیو",
+	"xenforoauth-generic-error": "اوہو، غلطی تھی ڳئی۔ مہربانی کرکے پچھوں ونڄو تے ول کوشش کرو۔ پیغام: $1",
+	"xenforoauth-external-error": "بیرونی سائٹ تہاݙی تصدیق کرݨ توں انکار کر ݙتا یا اونکوں غلطی پیش آئی۔ مہربانی کرکے ول کوشش کرو یا منتظم نال رابطہ کرو۔ پیغام ہا: $1",
+	"xenforoauth-form-merge": "XenForo کوں وکی اکاؤنٹ نال جوڑو",
+	"xenforoauth-form-unlink": "XenForo کوں وکی اکاؤنٹ توں الڳ کرو",
+	"xenforoauth-link-other": "تہاݙا XenForo اکاؤنٹ پہلے ای ٻئے صارف نال جُڑیا ہے۔ مہربانی کرکے رابطہ الڳ کرو یا منتظم نال رابطہ کرو۔",
+	"xenforoauth-link-same": "تہاݙا XenForo اکاؤنٹ پہلے ای تہاݙے صارف نال جُڑیا ہے، تاں تساں اونکوں ول کائنی جوڑ سڳدے۔",
+	"xenforoauth-error-no-authentication-workflow": "تساں پہلے شروع کیتے ڳئے XenForo تصدیق عمل کوں جاری رکھݨ دی درخواست کیتی، پر کوئی ایہو جیہا کائنی جیہڑا پہلے شروع تھی چکیا ہووے۔ مہربانی کرکے ول لاگ ان کرݨ دی کوشش کرکے نواں تصدیق عمل شروع کرو۔",
+	"xenforoauth-loginbutton-help": "تساں کوں تہاݙے XenForo اکاؤنٹ نال تصدیق کریندے۔",
+	"xenforoauth-link-help": "اپݨے وکی اکاؤنٹ کوں اپݨے XenForo اکاؤنٹ نال جوڑو۔",
+	"xenforoauth-param-error-label": "XenForo توں واپس آیا غلطی کوڈ",
+	"xenforoauth-param-error-help": "تصدیق ناکامی دی صورت اِچ، XenForo توں واپس آیا غلطی کوڈ۔",
+	"xenforoauth-param-code-label": "XenForo توں رسائی ٹوکن",
+	"xenforoauth-param-code-help": "کامیاب تصدیق دی صورت اِچ، XenForo توں واپس آیا رسائی ٹوکن۔",
+	"xenforoauth-change-account-not-linked": "تساں XenForo اکاؤنٹ رابطہ کائنی ہٹا سڳدے، کیوں جو تہاݙا اکاؤنٹ XenForo اکاؤنٹ نال جُڑیا کائنی۔",
+	"xenforoauth-auth-service-unknown-account": "نامعلوم XenForo اکاؤنٹ",
+	"xenforoauth-access-denied": "لاگ ان کائنی تھی سڳا۔ تساں اپݨے XenForo اکاؤنٹ معلومات تئیں رسائی توں انکار کر ݙتا۔",
+	"xenforoauth-local-exists": "تساں کامیابی نال اپݨے XenForo اکاؤنٹ اِچ لاگ ان تھی ڳئے ہو۔ پر، صارف ناں $1 آلا اکاؤنٹ پہلے ای موجود ہے۔ جے اوہ اکاؤنٹ تہاݙا ہے تاں مہربانی کرکے لاگ ان کرو تے اپݨا XenForo اکاؤنٹ اوندے نال جوڑو۔"
+}
